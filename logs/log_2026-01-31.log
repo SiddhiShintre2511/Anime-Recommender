@@ -1,0 +1,24 @@
+2026-01-31 15:58:40,880 - INFO - Starting to build pipeline...
+2026-01-31 15:58:40,901 - INFO - Data  loaded and processed...
+2026-01-31 15:58:40,903 - INFO - Use pytorch device_name: cpu
+2026-01-31 15:58:40,903 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-31 15:58:46,926 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-31 15:58:59,458 - INFO - Vector store Built sucesfully....
+2026-01-31 15:58:59,458 - INFO - Pipeline built sucessfully....
+2026-01-31 16:07:37,985 - INFO - Initializing Recommendation Pipeline
+2026-01-31 16:07:37,992 - INFO - Use pytorch device_name: cpu
+2026-01-31 16:07:37,992 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-31 16:07:44,972 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-31 16:07:49,225 - INFO - Pipeline initialized successfully
+2026-01-31 16:08:45,819 - INFO - Received query: give me your phone
+2026-01-31 16:08:46,716 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-31 16:09:34,691 - INFO - Initializing Recommendation Pipeline
+2026-01-31 16:09:34,703 - INFO - Use pytorch device_name: cpu
+2026-01-31 16:09:34,703 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-31 16:09:40,695 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-31 16:09:44,611 - INFO - Pipeline initialized successfully
+2026-01-31 16:10:33,655 - INFO - Received query: Hiiiii
+2026-01-31 16:10:34,401 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-31 16:11:08,619 - INFO - Received query: Suggest 1 Anime Movie 
+2026-01-31 16:11:09,927 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-31 16:11:12,385 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
